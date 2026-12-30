@@ -1,0 +1,6 @@
+id=rustdesk-input-autoon
+name=RustDesk Input Auto-On
+version=v1.0
+versionCode=1
+author=Hermes
+description=Re-enable the RustDesk Input accessibility service and its shortcut on every boot
